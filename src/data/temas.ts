@@ -1,0 +1,22 @@
+export const temasIniciales = [
+  { id: 1, titulo: "Leer novelas", interesante: false },
+  { id: 2, titulo: "Aprender inglés", interesante: false },
+  { id: 3, titulo: "Cocina básica", interesante: false },
+  { id: 4, titulo: "Ejercicio en casa", interesante: false },
+  { id: 5, titulo: "Fotografía", interesante: false },
+  { id: 6, titulo: "Viajes", interesante: false },
+  { id: 7, titulo: "Música", interesante: false },
+  { id: 8, titulo: "Películas", interesante: false },
+  { id: 9, titulo: "Arte", interesante: false },
+  { id: 10, titulo: "Historia", interesante: false },
+  { id: 11, titulo: "Tecnología", interesante: false },
+  { id: 12, titulo: "Programación", interesante: false },
+  { id: 13, titulo: "Deportes", interesante: false },
+  { id: 14, titulo: "Idiomas", interesante: false },
+  { id: 15, titulo: "Salud", interesante: false },
+  { id: 16, titulo: "Meditación", interesante: false },
+  { id: 17, titulo: "Economía", interesante: false },
+  { id: 18, titulo: "Psicología", interesante: false },
+  { id: 19, titulo: "Redes sociales", interesante: false },
+  { id: 20, titulo: "Videojuegos", interesante: false }
+];
